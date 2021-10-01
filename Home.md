@@ -14,7 +14,7 @@
   projects, e.g., a branch "gc_jculling" for Mike. Whenever the code is
   tested, has no side effects, and can therefore be used in the other
   models as well, these branches can be merged into "dev". Whenever we
-  make a code release, "dev" can be transferred into the "master" branch.
+  make a code release, "dev" can be transferred into the "main" branch.
 
 - New version numbers can be assigned as git tags in the master branch.
   The goal is 3.0 for our joint paper. 
