@@ -2,6 +2,12 @@
 
 ### Ideas for our git workflow
 
+- The "git-flow" workflow is explained here:
+
+  https://nvie.com/posts/a-successful-git-branching-model
+
+  https://nvie.com/files/Git-branching-model.pdf 
+
 - Most important: All new features are deactivated by default. This
   probably sounds very sad after you've invested many hours into a new
   and amazing KPP feature. However, I think this is the only way we can
